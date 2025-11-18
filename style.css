@@ -1,0 +1,83 @@
+
+body {
+  font-family: "Tahoma", sans-serif;
+  margin: 0;
+  background-color: #f8f9fa;
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background-color: #007bff;
+  color: #fff;
+  padding: 15px 0;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  padding: 60px 20px;
+  background-color: #e9f2ff;
+}
+
+.services {
+  padding: 40px 10px;
+}
+
+.service-box {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: inline-block;
+  width: 250px;
+  margin: 10px;
+  padding: 15px;
+}
+
+form {
+  display: inline-block;
+  text-align: right;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+footer {
+  background-color: #007bff;
+  color: white;
+  padding: 10px;
+  margin-top: 30px;
+}
+
+img{
+  width: 200px;
+  height: 200px;
+  border-radius:10px;
+}
+
+
